@@ -90,3 +90,5 @@ Languages spoken: 🇧🇷 Portuguese · 🇬🇧 English · 🇪🇸 Spanish
 ---
 <h3 align="center">Music. Code. Creativity. Innovation.</h3>
 <p align="center"><i>Always learning. Always experimenting. Always creating.</i></p>
+
+
